@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:padding="12dp"
+    tools:visibility="visible">
+
+    <!-- File Icon -->
+    <ImageView
+        android:id="@+id/ivFileIcon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/ic_file" />
+
+    <!-- File Name - First Row -->
+    <TextView
+        android:id="@+id/tvFileName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:layout_toStartOf="@+id/cbSelect"
+        android:layout_toEndOf="@+id/ivFileIcon"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="File Name"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+    <!-- File Details (Item Count for folders) - Second Row -->
+    <TextView
+        android:id="@+id/tvFileDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tvFileName"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:layout_toStartOf="@+id/cbSelect"
+        android:layout_toEndOf="@+id/ivFileIcon"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Calculating..."
+        android:textColor="#666666"
+        android:textSize="13sp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Modification Date - Second Row (next to details) -->
+    <TextView
+        android:id="@+id/tvModifyDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/tvFileDetails"
+        android:layout_alignBottom="@+id/tvFileDetails"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/tvFileDetails"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Date"
+        android:textColor="#999999"
+        android:textSize="12sp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Checkbox for selection -->
+    <CheckBox
+        android:id="@+id/cbSelect"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:visibility="gone" />
+
+</RelativeLayout>
